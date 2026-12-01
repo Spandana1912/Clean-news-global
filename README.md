@@ -67,7 +67,9 @@ Make sure you have the following installed:
    flutter pub get
    ```
 
-4. Configure Firebase for your target platform and provide the required environment variables in your local `.env` file.
+4. copy .env.example .env
+Open the .env file and replace the placeholder with your own NEWS_API_KEY.
+Configure Firebase for your target platform before running the app.
 
 5. Run the application:
 
