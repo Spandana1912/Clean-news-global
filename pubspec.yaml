@@ -1,6 +1,6 @@
 
 name: newsapp
-description: "A new Flutter project."
+description: "A multilingual Flutter news application with Firebase, AI-powered article summaries, text-to-speech, and personalized news browsing."
 publish_to: 'none'
 
 version: 1.0.0+1
