@@ -1,34 +1,98 @@
-Clean News Global
-Clean News Global is a Flutter news application designed to help readers browse news articles, open full articles, save articles for later, and manage their reading experience. The project uses Firebase services for account-related functionality and data, and includes an AI article-summary feature built with Firebase AI Logic.
-Project status: The Flutter web app has been launched in Chrome during development. The AI summary feature and the Dart analyzer issue still require further verification; see Known Issues.
+# Clean News Global 📰
 
-Features
-- User authentication: Registration and login screens, with an email-verification flow.
-- News browsing: View news articles and their available descriptions and details.
-- Open articles: Open article links from within the app or through the browser, depending on platform.
-- Saved articles: Access articles saved for later.
-- Profile and settings: User profile and application preference screens.
-- Theme support: Theme-related settings for the reading experience.
-- Notifications screen: A dedicated screen for notification-related functionality.
-- AI article summaries: An AI summary service using Firebase AI Logic. This feature is still being tested and should not be considered reliable until verified.
-- updated weather and location API via Geo-locator.
-- Text-to-voice article summary.
-Built With
-- Flutter and Dart — application UI and app logic
-- Firebase Authentication — user authentication
-- Cloud Firestore — cloud database functionality
-- Firebase AI Logic — generative AI summary functionality
-- Firebase App Check — app verification support
-- HTTP — network requests
-- Google Fonts — typography
-- URL Launcher — opening article links
-- WebView Flutter — displaying web content in supported app platforms
-- Flutter Dotenv — configuration support, where used by the project
-Getting Started
-Prerequisites
-Install the following before running the project:
+**Clean News Global** is a Flutter-based news application that brings news discovery, personalized reading, and multilingual accessibility together in one place. Users can browse news articles, explore different categories, save articles for later, and enjoy additional features such as text-to-speech and AI-powered article summaries.
+
+## ✨ Features
+
+- **News Browsing:** Discover news articles across multiple categories, including Indian and international news.
+- **Multilingual Support:** Access news in multiple regional languages.
+- **Article Reading:** Open and read complete articles through the app or browser.
+- **Saved Articles:** Bookmark articles and revisit them later.
+- **User Authentication:** Register and log in with email verification.
+- **AI Article Summaries:** Generate concise summaries of news articles using Firebase AI Logic.
+- **Text-to-Speech:** Listen to article content and summaries.
+- **Weather and Location:** Access location-based weather information using Geolocator and weather API integration.
+- **Theme Support:** Customize the reading experience with theme preferences.
+- **Profile and Settings:** Manage account details and application preferences.
+- **Notifications:** Dedicated notification interface for app updates and alerts.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Flutter & Dart | Cross-platform application development |
+| Firebase Authentication | User registration and login |
+| Cloud Firestore | Cloud data storage |
+| Firebase AI Logic | AI-powered article summaries |
+| Firebase App Check | Application verification |
+| Firebase Cloud Messaging | Push notification support |
+| HTTP | API requests and data fetching |
+| Geolocator | Location services |
+| Flutter TTS | Text-to-speech functionality |
+| SQLite (sqflite) | Local data storage |
+| Google Fonts | Typography |
+| URL Launcher | Opening external article links |
+| WebView Flutter | In-app web content |
+| Flutter Dotenv | Environment configuration |
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+Make sure you have the following installed:
+
 - Flutter SDK compatible with the project's Dart SDK constraint
 - Dart SDK (included with Flutter)
 - Git
-- A code editor such as Visual Studio Code or Android Studio
-- A Firebase project configured for the platforms you intend to run.
+- Visual Studio Code or Android Studio
+- A Firebase project configured for your target platform
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Spandana1912/Clean-news-global.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd Clean-news-global
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   flutter pub get
+   ```
+
+4. Configure Firebase for your target platform and provide the required environment variables in your local `.env` file.
+
+5. Run the application:
+
+   ```bash
+   flutter run
+   ```
+
+## 📱 Supported Platforms
+
+The project includes Flutter platform configuration for Android, iOS, Web, Windows, macOS, and Linux. Actual feature availability may vary by platform.
+
+## 🔐 Configuration
+
+This project uses Firebase services and environment-based configuration.
+
+Before running the application, configure your own Firebase project and provide the required environment values. Do not commit private API keys, credentials, or service-account files to the repository.
+
+## 👩‍💻 Author
+
+**Spandana Pabolu**
+
+B.Tech Computer Science and Engineering
+
+GitHub: [Spandana1912](https://github.com/Spandana1912)
+
+---
+
+*Built with Flutter and Firebase.*
